@@ -1,27 +1,29 @@
 {
   "scores": {
-    "JNJ": 0.5571,
-    "PG": 0.5392,
-    "GOOGL": 0.5267,
-    "AAPL": 0.526,
-    "V": 0.5204,
-    "META": 0.5162,
-    "XOM": 0.5107,
-    "TSLA": 0.4975,
-    "JPM": 0.4961,
-    "AMZN": 0.4892,
-    "WMT": 0.4884,
-    "HD": 0.4853,
-    "MSFT": 0.4497,
-    "UNH": 0.4485,
-    "NVDA": 0.3519
+    "V": 0.6139,
+    "GOOGL": 0.6095,
+    "TSLA": 0.554,
+    "HD": 0.5464,
+    "AAPL": 0.544,
+    "META": 0.5311,
+    "AMZN": 0.5283,
+    "PG": 0.5224,
+    "JNJ": 0.5127,
+    "XOM": 0.5046,
+    "WMT": 0.4811,
+    "JPM": 0.4658,
+    "UNH": 0.4378,
+    "MSFT": 0.4362,
+    "NVDA": 0.4336
   },
   "targets": {
-    "JNJ": 0.25
+    "V": 0.25,
+    "GOOGL": 0.25,
+    "TSLA": 0.25
   },
   "stopped_out": [],
   "dry_run": false,
-  "equity_after": 108701.21,
-  "market_open": false,
-  "date": "2026-12-21"
+  "equity_after": 108478.87,
+  "market_open": true,
+  "date": "2026-12-22"
 }
